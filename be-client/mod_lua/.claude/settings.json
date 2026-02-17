@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(documentation modding totalwar3 v7-x/**)",
+      "Write(documentation modding totalwar3 v7-x/**)"
+    ]
+  }
+}

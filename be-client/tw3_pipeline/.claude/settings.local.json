@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(ls -la \"C:\\\\project_TW\\\\tw3_pipeline\\\\_agent\"\" 2>/dev/null || dir \"C:project_TWtw3_pipeline_agent\" 2>nul || echo \"Directory not found or empty \")",
+      "Bash(ren:*)",
+      "Bash(echo:*)",
+      "Bash(RESULT=$?)",
+      "Bash(cat:*)"
+    ]
+  }
+}

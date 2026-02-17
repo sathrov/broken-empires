@@ -1,0 +1,2 @@
+# TW3 Pipeline - Dépendances Python
+# Aucune dépendance externe requise - utilise uniquement la bibliothèque standard Python 3.10+

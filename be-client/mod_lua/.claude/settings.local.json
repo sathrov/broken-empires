@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\project_TW\\\\mod_lua\\\\documentation modding totalwar3 v7-x\\\\ui\"\" /s)",
+      "Bash(tree:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(python:*)",
+      "Bash(ls:*)",
+      "Bash(ren:*)",
+      "Bash(dir \"C:\\\\project_TW\\\\mod_lua\\\\_agent\\\\tasks\")",
+      "Bash(grep:*)"
+    ]
+  }
+}
